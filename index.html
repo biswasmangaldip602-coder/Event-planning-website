@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Event Planning by Mangaldip Biswas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <h1>Mangaldip Biswas Event Planning</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#highlights">Event Highlights</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Event Gallery</a></li>
+                <li><a href="#booking">Book an Event</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Event Highlights Section -->
+    <section id="highlights" class="section">
+        <h2>Event Highlights</h2>
+        <p>We specialize in organizing spectacular events that leave a lasting impression. From corporate gatherings to weddings, we handle every detail.</p>
+    </section>
+
+    <!-- Event Services Section -->
+    <section id="services" class="section">
+        <h2>Our Services</h2>
+        <p>We offer a range of event planning services to make your occasion memorable.</p>
+        <div class="service">
+            <h3>Wedding Planning</h3>
+            <p>Complete wedding planning and execution. Packages starting from $2000.</p>
+        </div>
+        <div class="service">
+            <h3>Corporate Events</h3>
+            <p>Planning and managing corporate functions. Packages starting from $3000.</p>
+        </div>
+        <div class="service">
+            <h3>Private Parties</h3>
+            <p>Organizing exclusive private parties. Packages starting from $1500.</p>
+        </div>
+    </section>
+
+    <!-- Event Gallery Section (Interactive with JS) -->
+    <section id="gallery" class="section">
+        <h2>Event Gallery</h2>
+        <div class="gallery">
+            <img src="event1.jpg" alt="Event 1" class="gallery-item">
+            <img src="event2.jpg" alt="Event 2" class="gallery-item">
+            <img src="event3.jpg" alt="Event 3" class="gallery-item">
+        </div>
+        <button id="toggleGallery">Show More</button>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="section">
+        <h2>Book an Event</h2>
+        <form id="bookingForm">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="eventType">Event Type:</label>
+            <select id="eventType" name="eventType">
+                <option value="wedding">Wedding</option>
+                <option value="corporate">Corporate Event</option>
+                <option value="privateParty">Private Party</option>
+            </select>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 Mangaldip Biswas Event Planning. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
